@@ -1,63 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ai-evals.io/tools/compare.html</loc>
-    <lastmod>2026-02-11T01:48:16.262Z</lastmod>
-  </url>
-  <url>
     <loc>https://ai-evals.io/privacy/index.html</loc>
-    <lastmod>2026-02-01T02:42:04.598Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.093Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/methodology-long.html</loc>
-    <lastmod>2026-02-08T21:55:08.167Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.093Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/links/index.html</loc>
-    <lastmod>2026-02-11T00:34:46.037Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.093Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/cookbook/index.html</loc>
-    <lastmod>2026-02-11T00:26:34.459Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.091Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/community/index.html</loc>
-    <lastmod>2026-02-01T22:20:16.519Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.091Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/certify-your-agent/viewer.html</loc>
-    <lastmod>2026-02-23T00:48:18.146Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.091Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/about/index.html</loc>
-    <lastmod>2026-02-11T00:26:25.447Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-evals.io/certify-your-agent/index.html</loc>
-    <lastmod>2026-02-22T23:58:31.955Z</lastmod>
+    <lastmod>2026-09-01T14:08:10.739Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/community/001-launch.html</loc>
-    <lastmod>2026-02-01T22:19:44.075Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.091Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/cookbook/eval-ception.html</loc>
-    <lastmod>2026-02-10T23:18:51.886Z</lastmod>
+    <lastmod>2026-09-01T14:08:10.738Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/index.html</loc>
-    <lastmod>2026-02-21T06:23:26.688Z</lastmod>
+    <lastmod>2026-09-01T14:08:10.739Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/methodology-legend.html</loc>
-    <lastmod>2026-02-11T00:47:08.999Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.093Z</lastmod>
   </url>
   <url>
     <loc>https://ai-evals.io/methodology-short.html</loc>
-    <lastmod>2026-02-08T21:10:42.375Z</lastmod>
-  </url>
-  <url>
-    <loc>https://ai-evals.io/tools/compare-observable.html</loc>
-    <lastmod>2026-02-08T21:59:23.574Z</lastmod>
+    <lastmod>2026-06-09T02:08:04.093Z</lastmod>
   </url>
 </urlset>
